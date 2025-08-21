@@ -1,0 +1,9 @@
+{
+    "image": "mcr.microsoft.com/devcontainers/python:3",
+    // "features": {},
+    // "forwardPorts": [],
+    // "postCreateCommand": "",
+    // "customizations": {},
+    // "remoteUser": ""
+    }
+}
